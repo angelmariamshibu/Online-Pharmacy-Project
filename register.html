@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Pharmacy - Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>💊 ONLINE PHARMACY</h1>
+        <h3>Your Health, Our Priority</h3>
+
+        <img src="Online Pharmacy.jpg"
+             alt="Online Pharmacy"
+             class="header-image">
+    </header>
+
+    <nav>
+        <a href="index.html">🏠 Home</a>
+        <a href="catalogue.html">💊 Catalogue</a>
+        <a href="login.html">🔐 Login</a>
+        <a href="register.html">📝 Register</a>
+    </nav>
+
+    <main>
+
+        <section class="form-section">
+
+            <div class="form-box">
+
+                <h2>📝 User Registration</h2>
+
+                <p>
+                    Create your account to purchase medicines
+                    and healthcare products.
+                </p>
+
+
+                <form action="login.html">
+
+                    <label for="fullname">
+                        👤 Full Name
+                    </label>
+
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           placeholder="Enter Full Name"
+                           required>
+
+                    <label for="email">
+                        📧 Email
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter Email"
+                           required>
+
+                    <label for="mobile">
+                        📱 Mobile Number
+                    </label>
+
+                    <input type="tel"
+                           id="mobile"
+                           name="mobile"
+                           placeholder="Enter Mobile Number"
+                           required>
+
+                    <label>
+                        🚻 Gender
+                    </label>
+
+                    <div class="radio-group">
+
+                        <input type="radio"
+                               id="male"
+                               name="gender"
+                               value="Male"
+                               required>
+
+                        <label for="male">
+                            Male
+                        </label>
+
+
+                        <input type="radio"
+                               id="female"
+                               name="gender"
+                               value="Female">
+
+                        <label for="female">
+                            Female
+                        </label>
+
+                    </div>
+
+                    <label for="address">
+                        🏠 Address
+                    </label>
+
+                    <textarea id="address"
+                              name="address"
+                              rows="4"
+                              placeholder="Enter Your Address"
+                              required></textarea>
+
+                    <label for="category">
+                        💊 Select Category
+                    </label>
+
+                    <select id="category"
+                            name="category"
+                            required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                        <option value="prescription">
+                            Prescription Medicines
+                        </option>
+
+                        <option value="supplements">
+                            Health Supplements
+                        </option>
+
+                        <option value="personal-care">
+                            Personal Care
+                        </option>
+
+                        <option value="baby-care">
+                            Baby Care
+                        </option>
+
+                        <option value="equipment">
+                            Medical Equipment
+                        </option>
+
+                    </select>
+
+                    <label for="reg-password">
+                        🔒 Password
+                    </label>
+
+                    <input type="password"
+                           id="reg-password"
+                           name="password"
+                           placeholder="Create Password"
+                           required>
+
+                    <label for="confirm-password">
+                        🔐 Confirm Password
+                    </label>
+
+                    <input type="password"
+                           id="confirm-password"
+                           name="confirm"
+                           placeholder="Confirm Password"
+                           required>
+
+                    <div class="terms">
+
+                        <input type="checkbox"
+                               id="terms"
+                               name="terms"
+                               required>
+
+                        <label for="terms">
+                            I Agree to the Terms & Conditions
+                        </label>
+                    </div>
+
+                    <div class="form-buttons">
+
+                        <input type="submit"
+                               value="📝 Register">
+
+                        <input type="reset"
+                               value="❌ Clear">
+
+                    </div>
+                </form>
+
+                <p class="form-link">
+
+                    Already have an account?
+                    <a href="login.html">
+                        Login Here
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+
+        <h3>Thank You For Visiting Online Pharmacy</h3>
+        <p>📍 Mumbai, Maharashtra</p>
+        <p>☎ Contact: +91-9000000000</p>
+        <p>
+            📧 Email:
+            <a href="mailto:onlinepharmacy@gmail.com">
+                onlinepharmacy@gmail.com
+            </a>
+        </p>
+        <p>
+            &copy; 2026 Online Pharmacy. All Rights Reserved.
+        </p>
+
+    </footer>
+</body>
+</html>
